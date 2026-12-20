@@ -151,6 +151,7 @@
 - [VR Slack Channel](https://vrslack.typeform.com/to/mKpqkA) - Created by Eva Hoerth.
 - [VR Best Practices by Oculus](https://developer.oculus.com/documentation/intro-vr/latest/concepts/bp_intro/)
 - [Playstation VR on Reddit](https://www.reddit.com/r/playstationvr/)
+- [visionOS.fan](https://visionos.fan/) - Weekly Apple Vision Pro & visionOS newsletter (1,200+ subscribers) covering updates, apps, open-source tools, and free community submissions.
 
 ## e-Learning
 
